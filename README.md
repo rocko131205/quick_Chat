@@ -67,13 +67,17 @@ cd quick_Chat
 
 ### 2. Install dependencies
 
+Navigate into the cloned repository and run the install command:
+
 ```bash
+# Ensure you are in the quick_Chat directory
+cd quick_Chat
 npm install
 ```
 
 ### 3. Set up environment variables
 
-Create a `.env` file in the root directory:
+Create a `.env` file in the **root directory** of the project (`quick_Chat/.env`):
 
 ```env
 PORT=3570
@@ -86,7 +90,7 @@ EMAIL_PASS=your_app_password
 
 ### 4. Start MongoDB
 
-Make sure MongoDB is running locally:
+Make sure MongoDB is running locally. You can open a new terminal window for this:
 
 ```bash
 mongod
@@ -95,6 +99,8 @@ mongod
 Or use a cloud MongoDB URI in your `.env` file.
 
 ### 5. Run the application
+
+In the **root directory** (`quick_Chat`), start the server:
 
 ```bash
 # Production
